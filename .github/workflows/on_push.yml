@@ -35,7 +35,7 @@ jobs:
         run: |
           npm install
 
-      - name: Set Qase Run Description with Github Link
+      - name: Set Qase Run Description with GH Link
         run: |
           GITHUB_LINK="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           echo "QASE_TESTOPS_RUN_DESCRIPTION=[GitHub Action Run]($GITHUB_LINK)" >> $GITHUB_ENV
